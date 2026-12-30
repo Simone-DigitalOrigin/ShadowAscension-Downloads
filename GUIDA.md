@@ -1,6 +1,6 @@
 # Shadow Ascension · Guida del giocatore
 
-**3.5.1** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
+**3.5.2** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Come installare la mod](#installazione) · [Indice](#indice)
 
@@ -18,7 +18,7 @@ Le immagini illustrano luoghi e meccaniche della mod. Alcune provengono da versi
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Note di rilascio](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest) · [Versioni precedenti](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases)
 
-La versione 3.5.1 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
+La versione 3.5.2 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
 
 1. **Prepara Minecraft.** Nel Launcher avvia una volta Minecraft Java 26.3, poi chiudi il gioco e il Launcher.
 2. **Installa Forge.** Dalla [pagina ufficiale di Forge per Minecraft 26.3](https://files.minecraftforge.net/net/minecraftforge/forge/index_26.3.html) scegli **Installer** per la versione indicata. Se necessario espandi **Show all Versions**. Apri il file con Java 25 e scegli **Install client**. Se hai già il profilo Forge corretto, passa al punto 3.
@@ -362,6 +362,10 @@ Rimanete entro 16 blocchi. Le ombre incendiano con un alleato delle Fiamme e ral
 Con tutti e tre i Monarchi in combattimento, i danni ai boss aumentano del 20%. Il bonus si rinnova mentre combattete insieme e dura altri cinque secondi dopo l’ultima attivazione.
 
 ## Ricette
+
+Dal Fabbro del Vespro apri **Forgia**. Sotto ogni ricetta trovi i materiali e le quantità richieste. Passa il mouse su ogni icona per vedere quanti ne hai e come ottenerli. Le icone sono informative. Per forgiare premi il nome della ricetta.
+
+Per esempio, passa sulla **Piuma del vento** sotto la Corazza alata. Sconfiggi la Tessitrice nel Chiostro del Vento con il Richiamo, tre frammenti e il nucleo ottenuto dal Custode. Ritrovi le indicazioni anche nel Ricettario. In inventario la descrizione dell’oggetto appare sotto il nome senza premere Maiusc.
 
 ### Zaino e spoglie
 
