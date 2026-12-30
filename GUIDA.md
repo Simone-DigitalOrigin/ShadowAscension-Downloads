@@ -1,6 +1,6 @@
 # Shadow Ascension · Guida del giocatore
 
-**3.5.0** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
+**3.5.1** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Come installare la mod](#installazione) · [Indice](#indice)
 
@@ -18,7 +18,7 @@ Le immagini illustrano luoghi e meccaniche della mod. Alcune provengono da versi
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Note di rilascio](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest) · [Versioni precedenti](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases)
 
-La versione 3.5.0 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
+La versione 3.5.1 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
 
 1. **Prepara Minecraft.** Nel Launcher avvia una volta Minecraft Java 26.3, poi chiudi il gioco e il Launcher.
 2. **Installa Forge.** Dalla [pagina ufficiale di Forge per Minecraft 26.3](https://files.minecraftforge.net/net/minecraftforge/forge/index_26.3.html) scegli **Installer** per la versione indicata. Se necessario espandi **Show all Versions**. Apri il file con Java 25 e scegli **Install client**. Se hai già il profilo Forge corretto, passa al punto 3.
@@ -46,22 +46,29 @@ Da **J → Personaggio → Opzioni** puoi sospendere e riprendere i consigli e l
 | --- | --- | --- |
 | 1 | Classe, mana, prima abilità | 1 |
 | 2 | Incarichi e indicatori | 1 |
-| 3 | Equipaggiamento e statistiche | 2 |
-| 4 | Botteghe | 2 |
-| 5 | Forgia fino a +3 e talenti | 3 |
-| 7 | Zaino e raccolta | 3 |
-| 10 | Bacheca, Abisso e prova D | 5 |
-| 12 | Accessori | 5 |
-| 15 | Cristalli, gemme e tempra +5 | 5 |
-| 20 | Banca, specialità e prova C | 10 |
-| 25 | Taglie e cacce settimanali | 10 |
-| 30 | Tempra fino a +7 | 10 |
-| 35 | Prova B e arti avanzate | 15 |
-| 40 | Torri e Risonanze | 15 |
-| 50 | Dominio | 25 |
-| 55 | Varchi rossi e prova A | 25 |
-| 70 | Armi del fabbro leggendario | 35 |
-| 80 | Prova S | 35 |
+| 3 | Equipaggiamento e statistiche | 1 |
+| 4 | Botteghe | 1 |
+| 5 | Forgia fino a +3 e talenti | 1 |
+| 7 | Zaino e raccolta | 1 |
+| 10 | Bacheca, Abisso e prova D | 2 |
+| 12 | Accessori | 2 |
+| 15 | Cristalli, gemme e tempra +5 | 3 |
+| 20 | Banca, specialità e prova C | 4 |
+| 25 | Taglie e cacce settimanali | 5 |
+| 30 | Tempra fino a +7 | 6 |
+| 35 | Prova B e arti avanzate | 7 |
+| 40 | Torri e Risonanze | 8 |
+| 45 | Più ombre in campo | 9 |
+| 50 | Dominio | 10 |
+| 55 | Varchi rossi e prova A | 12 |
+| 60 | Più ombre in campo | 15 |
+| 65 | Più ombre in campo | 18 |
+| 70 | Armi del fabbro leggendario | 21 |
+| 75 | Più ombre in campo | 25 |
+| 80 | Prova S | 29 |
+| 85 | Più ombre in campo | 33 |
+| 90 | Più ombre in campo | 38 |
+| 95 | Più ombre in campo | 44 |
 | 100 | Nazionale e prestigio | 50 |
 
 Nelle pagine con l’inventario visibile, clic sinistro per prendere e posare una pila, clic destro per dividerla o posare una unità. Posa gli oggetti prima di cambiare pagina. Le icone dei comandi non sono oggetti prelevabili.
@@ -217,6 +224,8 @@ Avvicinati alla meta confermata che stai seguendo per vedere un breve promemoria
 
 ## Pietre e boss
 
+Gli altari, le arene e gli avamposti sono più distanziati. Per trovare una meta usa **J → Esplora**. Il segnale dorato indica la zona da controllare, quello turchese una struttura confermata. I luoghi già costruiti rimangono al loro posto.
+
 Il Richiamo cerca prima un boss attivo vicino, poi una pietra. Usalo su terreno aperto. Le pietre hanno un livello vicino al tuo, fino a 100. Attaccale come creature. Al primo colpo e a metà salute preparati alle ondate. Elimina prima il Cenobita se cura i nemici.
 
 Distruggere la pietra dà 2 o 3 frammenti più uno ogni 15 livelli della pietra, una pergamena e il 1% di possibilità di un cristallo. Per sfidare un boss scegli **J → Esplora → Arene** e usa il Richiamo sull’altare con i materiali indicati.
@@ -257,6 +266,8 @@ Quando parti senza ombre in campo e ne evochi più di 12, arrivano in ondate da 
 5. **Salva un gruppo.** In **H → slot 3 → Componi gruppo → Singole** scegli per esempio uno zombi e uno scheletro. Salva e premi B a menu chiuso. Ripeti per congedarli. **N** conserva quattro squadre anche quando assegni magie agli stessi slot. **N → Auto** prepara un gruppo in base all’autonomia disponibile.
 
 ### Mana e ordini
+
+Finché hai almeno un’ombra in campo vedi la barra blu del mana anche fuori dal combattimento. Il limite vale per tutti i Monarchi delle Ombre, compresi quelli già creati. Dal livello 1 al 9 puoi evocare una sola ombra, al 10 due. Il limite aumenta ogni cinque livelli fino a 50 al livello 100. Le altre ombre restano disponibili nell’esercito e nella riserva.
 
 | Ombra | Costo di evocazione | Consumo al secondo |
 | --- | --- | --- |
