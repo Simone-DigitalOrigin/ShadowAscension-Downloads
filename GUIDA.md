@@ -1,6 +1,6 @@
 # Shadow Ascension · Guida del giocatore
 
-**3.5.3** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
+**3.5.4** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Come installare la mod](#installazione) · [Indice](#indice)
 
@@ -18,7 +18,7 @@ Le immagini illustrano luoghi e meccaniche della mod. Alcune provengono da versi
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Note di rilascio](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest) · [Versioni precedenti](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases)
 
-La versione 3.5.3 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
+La versione 3.5.4 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
 
 1. **Prepara Minecraft.** Nel Launcher avvia una volta Minecraft Java 26.3, poi chiudi il gioco e il Launcher.
 2. **Installa Forge.** Dalla [pagina ufficiale di Forge per Minecraft 26.3](https://files.minecraftforge.net/net/minecraftforge/forge/index_26.3.html) scegli **Installer** per la versione indicata. Se necessario espandi **Show all Versions**. Apri il file con Java 25 e scegli **Install client**. Se hai già il profilo Forge corretto, passa al punto 3.
@@ -98,7 +98,7 @@ Punta il nemico per leggere i punti vita. Le barre seguono i bersagli vicini vis
 
 | Tasto iniziale | Uso |
 |---|---|
-| J | Diario e Guida in alto a destra |
+| J | Apri o chiudi il diario. Guida in alto a destra |
 | H | Assegna magie e gruppi ai quattro slot |
 | R | Slot 1, inizialmente abilità di classe |
 | V | Slot 2, inizialmente Passo per Ombre o Scatto dal livello 5 per Fiamme e Gelo |
@@ -243,6 +243,10 @@ In alternativa accovacciati e usa il Richiamo entro otto blocchi da una pietra i
 ![Il Carillon di Rame](Immagini/Carillon.png)
 
 ## Esercito
+
+**Il diario resta aperto.** Seleziona un’ombra e premi **Sposta in riserva**. Torni all’esercito con gli stessi filtri e la stessa pagina. Se togli l’ultima ombra della pagina, torni alla pagina precedente. Per reinserire più ombre, apri **Riserva** e selezionale una alla volta. Anche quando l’elenco si svuota puoi continuare a navigare.
+
+Premi **J** per uscire da qualsiasi pagina, anche dalla guida. Se hai cambiato il tasto del diario, usa quello scelto. **Esc** chiude il diario, mentre nella guida torna prima all’indice o al menu.
 
 **Battaglie numerose.** Il gioco adatta particelle, scie, scintillii lontani e barre della vita in base alla folla, ai tempi dei fotogrammi e al carico del server. I danni sullo stesso nemico in rapida successione compaiono come una somma. Il dettaglio torna gradualmente al profilo scelto. Non devi attivare nulla.
 

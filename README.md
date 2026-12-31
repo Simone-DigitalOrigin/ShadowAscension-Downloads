@@ -6,7 +6,7 @@
 
 ## Come iniziare
 
-Per la 3.5.3 usa Minecraft Java Edition 26.3, Forge 66.1.11 e Java 25. Copia `shadowascension.jar` nella cartella `mods` del profilo Forge. Avvia il gioco e premi **J** per aprire il diario.
+Per la 3.5.4 usa Minecraft Java Edition 26.3, Forge 66.1.11 e Java 25. Copia `shadowascension.jar` nella cartella `mods` del profilo Forge. Avvia il gioco e premi **J** per aprire il diario.
 
 [Requisiti e installazione passo per passo](GUIDA.md#installazione) · [Ultima release](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest) · [Archivio](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases)
 
