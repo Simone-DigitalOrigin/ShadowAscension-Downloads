@@ -1,6 +1,6 @@
 # Shadow Ascension · Guida del giocatore
 
-**3.5.2** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
+**3.5.3** · Minecraft Java 26.3 · Forge 66.1.11 · Java 25 · Singolo e cooperativa
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Come installare la mod](#installazione) · [Indice](#indice)
 
@@ -18,7 +18,7 @@ Le immagini illustrano luoghi e meccaniche della mod. Alcune provengono da versi
 
 **[Scarica Shadow Ascension · Ultima versione stabile](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)** · [Note di rilascio](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest) · [Versioni precedenti](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases)
 
-La versione 3.5.2 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
+La versione 3.5.3 è stata provata con **Minecraft Java Edition 26.3**, **Forge 66.1.11** e **Java 25**. Se il link scarica una versione più recente, controlla i requisiti nelle note di rilascio. La mod è per Java Edition su PC.
 
 1. **Prepara Minecraft.** Nel Launcher avvia una volta Minecraft Java 26.3, poi chiudi il gioco e il Launcher.
 2. **Installa Forge.** Dalla [pagina ufficiale di Forge per Minecraft 26.3](https://files.minecraftforge.net/net/minecraftforge/forge/index_26.3.html) scegli **Installer** per la versione indicata. Se necessario espandi **Show all Versions**. Apri il file con Java 25 e scegli **Install client**. Se hai già il profilo Forge corretto, passa al punto 3.
@@ -110,6 +110,7 @@ Punta il nemico per leggere i punti vita. Le barre seguono i bersagli vicini vis
 | N | Squadre e tracce per Ombre, combo per Fiamme e Gelo |
 | U | Cambia posizione o visibilità della barra delle abilità |
 | M / Z / K | Mostra la minimappa, cambia zoom, mostra o nasconde il radar, rispettivamente |
+| Ctrl + Spazio | Decolla da terra con la Corazza alata (15% di energia) |
 | Spazio / Ctrl | In caduta avvia la planata, poi tieni premuto Scatto per accelerare |
 
 Nelle ruote punta una voce e rilascia. Al centro annulli. Il tempo continua a scorrere. In **Opzioni → Comandi** puoi risolvere conflitti con altre mod. H mostra i tasti effettivi.
@@ -444,7 +445,13 @@ Le riduzioni dei pezzi indossati si sommano fino al 28% per quattro +7 sui danni
 
 ## Volo
 
-Crea la Corazza alata del crepuscolo con nucleo e piuma. Se possiedi già la Corazza dell’alba usa la ricetta di evoluzione. Indossala, salta da un punto rialzato con spazio davanti e premi di nuovo Salto in caduta. Tieni premuto **Scatto** guardando poco sopra l’orizzonte per riprendere quota senza razzi.
+Crea la Corazza alata del crepuscolo con nucleo e piuma. Se possiedi già la Corazza dell’alba usa la ricetta di evoluzione. Indossala e scegli uno spazio aperto.
+
+**Da terra**, tieni premuto **Ctrl sinistro** e premi **Spazio** una volta. Con almeno il 15% di energia le ali si aprono automaticamente. Il decollo consuma il 15% della carica massima. Lascia almeno quattro blocchi liberi sopra la testa. Se hai rimappato i tasti, usa **Scatto + Salto**.
+
+**In volo**, rilascia Salto e mantieni Scatto guardando poco sopra l’orizzonte per prendere quota senza razzi. Per partire da un punto rialzato senza spendere la carica del decollo, salta senza Scatto e premi di nuovo Salto mentre cadi.
+
+Decollo, planata e propulsione non consumano la durabilità della Corazza alata. I colpi subiti possono ancora danneggiarla.
 
 Rilascia Scatto per recuperare energia. Una carica dà circa 10 secondi di spinta. La ricarica completa richiede circa 20 secondi in planata o 10 a terra. Controlla la barra o usa `/ombra ali`.
 

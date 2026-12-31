@@ -1,4 +1,4 @@
-# Shadow Ascension 3.5.2 · Il rito delle ombre
+# Shadow Ascension 3.5.3 · Il rito delle ombre
 
 [Guida completa](GUIDA.md#indice) · [Installazione](GUIDA.md#installazione) · [Scarica la mod](https://github.com/Simone-DigitalOrigin/ShadowAscension-Downloads/releases/latest/download/shadowascension.jar)
 
